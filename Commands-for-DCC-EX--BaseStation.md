@@ -1,9 +1,9 @@
 ## DCC++ EX Command Reference ##
 [DCC++ EX](https://github.com/DCC-EX/BaseStation-EX) Provides an Application Programming Interface (API) that other applications to send simple text commands that can operate your Command Station. Several "front end" controllers are available or you can easily create your own. Here are some examples:
   
-The Command Line from a Serial Monitor like the Arduino Serial Monitor or Putty
-[DCC++ Controller Software](https://github.com/DccPlusPlus/Controller)
-[JMRI Railroad ControlSofware](http://www.jmri.org/)  
+* The Command Line from a Serial Monitor like the Arduino Serial Monitor or Putty
+* [DCC++ Controller Software](https://github.com/DccPlusPlus/Controller)
+* [JMRI Railroad ControlSofware](http://www.jmri.org/)  
 
 This reference explains the available command structure, and for commands that provide them, their responses. If you are testing your Command Station or writing your own control program, make sure you have the latest release of the [DCC++ Command Station Firmware](https://github.com/DCC-EX/BaseStation-EX).
 
@@ -39,12 +39,18 @@ You can view and edit this code in the [Arduino IDE](https://www.arduino.cc/en/M
 
     Returns: **&lt;Q ID&gt;** (active) or **&lt;q ID&gt>** (not active)
 
- * **< E > Upper case E**: Command to **Store** definitions to EEPROM
-  * Returns: **< e nTurnouts nSensors >**
- * **< e > Lower Case e**: Command to **Erase ALL (turnouts, sensors, and outputs)** definitions from EEPROM 
-  * Returns: **< 0 >** EEPROM Empty 
- * **(There is NO Un-Delete)** 
- * **< D > Upper Case D**: Please See [Diagnostics-< D >-Command Page](https://github.com/DccPlusPlus/BaseStation/wiki/Diagnostics---D---Command)  
+ * **&lt;E&gt; Upper case E**: Command to **Store** definitions to EEPROM
+
+    Returns: **&lt;e nTurnouts nSensors&gt**
+
+ * **&lt;e&gt; Lower Case e**: Command to **Erase ALL (turnouts, sensors, and outputs)** definitions from EEPROM
+ 
+    Returns: **&lt;0&gt;** EEPROM Empty
+ 
+   **(There is NO Un-Delete)**
+ 
+ * **&lt;D&gt; Upper Case D**: Please See [Diagnostics-&lt;D&gt;-Command Page](https://github.com/DccPlusPlus/BaseStation/wiki/Diagnostics---D---Command)
+  
  * There are a few other DeBugging commands in SerialCommand.cpp that should only be used by advanced users (Potentially Harmful if not used correctly).
 
 
@@ -53,7 +59,7 @@ You can view and edit this code in the [Arduino IDE](https://www.arduino.cc/en/M
 
 #### THROTTLE ####
 
-**The CAB throttle format**  is **< t REGISTER CAB SPEED DIRECTION>**.  
+**The CAB throttle format**  is **&lt;t REGISTER CAB SPEED DIRECTION&gt;**.  
 
 Breakdown for this example **<t 1 03 20 1>** is:  
 **"<"** = Listen to me I am the beginning of a DCC++ command. (A space after **<** is not required but acceptable)   
