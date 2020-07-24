@@ -20,7 +20,7 @@ There are lots of resources in addition the web page and this Wiki. You can down
 
 **[Diagnostics-< D >-Command Page](https://github.com/DCC-EX/BaseStation-EX/wiki/Diagnostics---D---Command)** - A self help page if things are not working quite right.  
 
-**[DCC++ BaseStation Commands](https://github.com/DCC-EX/BaseStation-EX/wiki/Commands-for-DCCpp-BaseStation)** - Descriptions of the DCC++ BaseStation Commands.  
+**[DCC++ BaseStation Commands](https://github.com/DCC-EX/BaseStation-EX/wiki/Commands-for-DCC-EX--BaseStation)** - Descriptions of the DCC++ BaseStation Commands.  
 
 ## Pages of Importance and Links
 
