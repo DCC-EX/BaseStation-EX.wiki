@@ -1,5 +1,3 @@
-# DCC An Introduction #
-
 ## What is DCC? 
 
 DCC is an acronym for **Digital Command Control**. It is a standard developed by the NMRA (National Model Railroad Association) for controlling model railroads with digital signals. Notice we did not say "controlling model trains", that is because DCC allows you to control anything on your layout from your locomotives and all their features (lights, horn, bell, etc.) to your led lights and signals and even accessories like turnouts (the switches that control which track a train rides on).
