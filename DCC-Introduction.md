@@ -16,7 +16,7 @@ DCC creates a bipolar Pulse Width Modulated (PWM) square wave. That means it tur
 
 ## What are the Benefits of DCC (and thereby DCC++ EX)?
 
-With DCC it is possible for multiple locomotives to be running at different speeds and in different directions all at the same time on the same track! And you can control everything from the palm of your hand with a controller".
+With DCC it is possible for multiple locomotives to be running at different speeds and in different directions all at the same time on the same track! And you can control everything from the palm of your hand with a controller.
 
 DCC is a standard, which means that all of the different products from different manufacturers can all work together. You aren't tied to one manufacturer and as new products come to market, you can add them to your layout.
 
